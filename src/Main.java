@@ -7,6 +7,10 @@ public class Main {
        // concatenateStrings("Salam","Dunya");
        // System.out.println(areAnagrams("listen", "silent"));
        // System.out.println(areAnagrams("aab", "abb"));
+        System.out.println(isPalindrome("level"));
+        System.out.println(isPalindrome("hello"));
+        System.out.println(isPalindrome("madam"));
+        System.out.println(isPalindrome("java"));
     }
     public static void readStringInUpperCase(String text)
     {
@@ -56,5 +60,32 @@ public class Main {
         }
 
         return true;
+    }
+    public static boolean isPalindrome(String word)
+    {
+        char[] 	originalArray= word.toCharArray();
+        char[] 	reverseArray=new char[	originalArray.length];
+        int index=0;
+        for(int i =	originalArray.length-1 ;i>=0;i--)
+
+        {
+            	reverseArray[index]=	originalArray[i];
+            index++;
+        }
+        int matchingCount =0;
+        for(int z=0;  z<	originalArray.length;z++)
+        {
+            if (	originalArray[z]==	reverseArray[z])
+            {
+                matchingCount++;
+            }
+        }
+        if(matchingCount ==	originalArray.length)
+        {
+            return true;
+        }
+        else {
+            return false;
+        }
     }
 }

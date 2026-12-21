@@ -4,7 +4,9 @@ public class Main {
 
        // readStringInUpperCase("Salam");
        // countCharacterOccurrences("Salam",'a');
-        concatenateStrings("Salam","Dunya");
+       // concatenateStrings("Salam","Dunya");
+       // System.out.println(areAnagrams("listen", "silent"));
+       // System.out.println(areAnagrams("aab", "abb"));
     }
     public static void readStringInUpperCase(String text)
     {
